@@ -17,3 +17,17 @@ function addFilmToWatchList(title, director, year, genre, rating){
 
 addFilmToWatchList("Hereditary", "Ari Aster", "2018", "Psychological horror", "90%")
 addFilmToWatchList("Mandy", "Panos Cosmatos", "2018", "Surrealist action horror", "91%")
+
+function displayFilms(){
+
+    const newDiv = document.createElement("div")
+    filmsWatched.forEach((film) => {
+        const p = document.createElement("p")
+        p.textContent = `Title: ${film.title} Director: ${film.director}, Genre: ${film.genre}, Year: ${film.year}`
+        newDiv.appendChild(p)
+    })
+
+    document.body.appendChild(newDiv)
+}
+
+displayFilms()
